@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I’m currently working on improving my web development and problem-solving skills.<br>I’m looking to collaborate on beginner-friendly web development projects.<br>I’m looking for help with advanced JavaScript concepts and real-world projects.<br>I’m currently learning JavaScript and modern web technologies.<br>Ask me about Java, JavaScript, and basic web development.<br>Fun fact: I enjoy learning new technologies and solving coding challenges.
 
 
