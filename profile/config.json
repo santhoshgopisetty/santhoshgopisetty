@@ -1,0 +1,113 @@
+{
+  "username": "santhoshgopisetty",
+  "headerName": "SANTHOSH",
+  "role": "Full stack developer building MERN & modern web apps",
+  "location": "India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.27,
+    "y": 0.22,
+    "size": 0.64
+  },
+  "accent": "red",
+  "about": [
+    {
+      "message": "building Vynx, a sleek private one-to-one chat platform",
+      "date": "today"
+    },
+    {
+      "message": "exploring health-copilot and full-stack AI workflows",
+      "date": "this week"
+    },
+    {
+      "message": "shipped manual HTTP routing with plain Node.js & React",
+      "date": "last month"
+    },
+    {
+      "message": "built RentEase MERN rental platform with admin analytics",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "grinding daily DSA problems in JavaScript",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "init: full stack web developer on GitHub",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "Vynx",
+      "url": "https://github.com/santhoshgopisetty/Vynx",
+      "description": "Modern private chat platform for seamless one-to-one conversations and distraction-free messaging.",
+      "language": "JavaScript",
+      "tags": ["React", "Chat", "Full-Stack"]
+    },
+    {
+      "name": "HTTP-ROUTING",
+      "url": "https://github.com/santhoshgopisetty/HTTP-ROUTING",
+      "description": "Full-stack user management app built with plain Node.js http routing and a React + Vite frontend.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "HTTP", "React"]
+    },
+    {
+      "name": "RentEase",
+      "url": "https://github.com/santhoshgopisetty/RentEase-Furniture-Appliance-Rental-Platform",
+      "description": "MERN-stack furniture and appliance rental platform with carts, scheduling, and admin analytics.",
+      "language": "JavaScript",
+      "tags": ["MongoDB", "Express", "MERN"]
+    },
+    {
+      "name": "minimalist-store",
+      "url": "https://github.com/santhoshgopisetty/react-minimalist-ecommerce",
+      "description": "Tech gear e-commerce storefront with Redux Toolkit cart state, URL filters, and glassmorphism UI.",
+      "language": "CSS",
+      "tags": ["React", "Redux", "UI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@santhoshgopisetty",
+      "url": "https://instagram.com/santhoshgopisetty",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "santhoshgopisetty",
+      "url": "https://github.com/santhoshgopisetty",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/santhoshgopisetty",
+      "url": "https://linkedin.com/in/santhoshgopisetty",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "santhoshgopisetty4@gmail.com",
+      "url": "mailto:santhoshgopisetty4@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
