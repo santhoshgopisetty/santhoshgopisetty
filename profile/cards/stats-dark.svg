@@ -48,7 +48,7 @@
     
         <g>
           <rect class="tower-blk" style="animation-delay:0.00s" x="68" y="260" width="46" height="14" rx="3" fill="#5A0D12"/><rect class="tower-blk" style="animation-delay:0.08s" x="68" y="242" width="46" height="14" rx="3" fill="#5A0D12"/><rect class="tower-blk" style="animation-delay:0.16s" x="68" y="224" width="46" height="14" rx="3" fill="#5A0D12"/><rect class="tower-blk" style="animation-delay:0.24s" x="68" y="206" width="46" height="14" rx="3" fill="#9A1218"/><rect class="tower-blk" style="animation-delay:0.32s" x="68" y="188" width="46" height="14" rx="3" fill="#9A1218"/><rect class="tower-blk" style="animation-delay:0.40s" x="68" y="170" width="46" height="14" rx="3" fill="#9A1218"/><rect class="tower-blk" style="animation-delay:0.48s" x="68" y="152" width="46" height="14" rx="3" fill="#E1141A"/><rect class="tower-blk" style="animation-delay:0.56s" x="68" y="134" width="46" height="14" rx="3" fill="#E1141A"/><rect class="tower-blk" style="animation-delay:0.64s" x="68" y="116" width="46" height="14" rx="3" fill="#E1141A"/><rect class="tower-blk" style="animation-delay:0.72s" x="68" y="98" width="46" height="14" rx="3" fill="#FF5A5E"/>
-          <text class="tower-blk" style="animation-delay:0.80s" x="91" y="88" font-size="15" font-weight="700" text-anchor="middle" fill="#FBF3EC">164</text>
+          <text class="tower-blk" style="animation-delay:0.80s" x="91" y="88" font-size="15" font-weight="700" text-anchor="middle" fill="#FBF3EC">168</text>
           <text x="91" y="300" font-size="12" text-anchor="middle" fill="#A98F8B">Commits</text>
         </g>
       
@@ -72,7 +72,7 @@
       
         <g>
           <rect class="tower-blk" style="animation-delay:0.64s" x="516" y="260" width="46" height="14" rx="3" fill="#5A0D12"/><rect class="tower-blk" style="animation-delay:0.72s" x="516" y="242" width="46" height="14" rx="3" fill="#5A0D12"/><rect class="tower-blk" style="animation-delay:0.80s" x="516" y="224" width="46" height="14" rx="3" fill="#9A1218"/><rect class="tower-blk" style="animation-delay:0.88s" x="516" y="206" width="46" height="14" rx="3" fill="#9A1218"/><rect class="tower-blk" style="animation-delay:0.96s" x="516" y="188" width="46" height="14" rx="3" fill="#E1141A"/><rect class="tower-blk" style="animation-delay:1.04s" x="516" y="170" width="46" height="14" rx="3" fill="#FF5A5E"/>
-          <text class="tower-blk" style="animation-delay:1.12s" x="539" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#FBF3EC">17</text>
+          <text class="tower-blk" style="animation-delay:1.12s" x="539" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#FBF3EC">18</text>
           <text x="539" y="300" font-size="12" text-anchor="middle" fill="#A98F8B">Repos</text>
         </g>
       
